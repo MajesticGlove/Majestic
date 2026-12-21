@@ -1966,6 +1966,35 @@
       "badge": ""
     },
     {
+      "product_title": "3142-TH/THY Cut-Less\u00ae Korplex\u00ae Sleeves",
+      "short_description": "ANSI/ISEA 105-2024 Cut Level A4",
+      "default_part_number": "3142-TH/THY",
+      "default_price": "",
+      "bullet1": "18-Gauge Korplex\u00ae Knit",
+      "bullet2": "Elastic in Wrist & Bicep",
+      "bullet3": "Tapered Fit",
+      "bullet4": "Thumbhole for Dexterity",
+      "bullet5": "",
+      "bullet6": "",
+      "bullet7": "",
+      "img_url": "https://majesticglove.github.io/Majestic/images/products/3142-TH-THY_1200.jpg",
+      "badge": "",
+      "sizes": [
+        {
+          "label": "14\" Hi-Vis",
+          "part": "3142-14THY"
+        },
+        {
+          "label": "18\"",
+          "part": "3142-18TH"
+        },
+        {
+          "label": "18\" Hi-Vis",
+          "part": "3142-18THY"
+        }
+      ]
+    },
+    {
       "product_title": "3142-14THY Cut-Less\u00ae Korplex\u00ae sleeve",
       "short_description": "ANSI/ISEA 105-2024 Cut Level A4",
       "default_part_number": "3142-14THY",
@@ -2038,36 +2067,6 @@
       "bullet6": "Vend-Packed Options Available",
       "bullet7": "",
       "img_url": "https://majesticglove.github.io/Majestic/images/products/31426-18THSO_1200.jpg",
-      "badge": ""
-    },
-    {
-      "product_title": "3142-TH Cut-Less\u00ae Korplex\u00ae sleeve",
-      "short_description": "ANSI/ISEA 105-2024 Cut Level A4",
-      "default_part_number": "3142-TH",
-      "default_price": "",
-      "bullet1": "18-Gauge Korplex\u00ae Knit",
-      "bullet2": "Elastic Wrist & Bicep",
-      "bullet3": "Gray Nylon Palm",
-      "bullet4": "Thumbhole for Dexterity",
-      "bullet5": "Tapered Fit",
-      "bullet6": "",
-      "bullet7": "",
-      "img_url": "https://majesticglove.github.io/Majestic/images/products/3142-18TH_1200.jpg",
-      "badge": ""
-    },
-    {
-      "product_title": "3142-THY Hi-Vis Cut-Less\u00ae Korplex\u00ae sleeve",
-      "short_description": "ANSI/ISEA 105-2024 Cut Level A4",
-      "default_part_number": "3142-THY",
-      "default_price": "",
-      "bullet1": "18-Gauge Korplex\u00ae Knit",
-      "bullet2": "Elastic Wrist & Bicep",
-      "bullet3": "Gray Nylon Palm",
-      "bullet4": "Thumbhole for Dexterity",
-      "bullet5": "Tapered Fit",
-      "bullet6": "",
-      "bullet7": "",
-      "img_url": "https://majesticglove.github.io/Majestic/images/products/3142-18THY_1200.jpg",
       "badge": ""
     },
     {
@@ -6061,6 +6060,31 @@
       "badge": ""
     },
     {
+      "product_title": "85-2010 Wrecker Safety Glasses",
+      "short_description": "Meets ANSI Z87.1+",
+      "default_part_number": "85-2010",
+      "default_price": "",
+      "bullet1": "Wraparound Frame",
+      "bullet2": "Anti-Fog Certified Treatment",
+      "bullet3": "Anti-Scratch, Hard Coated Lens",
+      "bullet4": "Soft Padded Nose Piece",
+      "bullet5": "99.9% UVA/UVB Protection",
+      "bullet6": "",
+      "bullet7": "",
+      "img_url": "https://majesticglove.github.io/Majestic/images/products/85-2010-Wrecker_1200.jpg",
+      "badge": "",
+      "sizes": [
+        {
+          "label": "Clear Anti-Fog",
+          "part": "85-2010CRA"
+        },
+        {
+          "label": "Smoke Anti-Fog",
+          "part": "85-2010SKA"
+        }
+      ]
+    },
+    {
       "product_title": "85-2010AMB Safety Glasses Amber",
       "short_description": "",
       "default_part_number": "85-2010AMB",
@@ -6179,6 +6203,31 @@
       "bullet7": "",
       "img_url": "https://majesticglove.github.io/Majestic/images/products/85-2010SMR_1200.jpg",
       "badge": ""
+    },
+    {
+      "product_title": "85-2107 In-Sight Safety Glasses",
+      "short_description": "Meets ANSI Z87.1+",
+      "default_part_number": "85-2107",
+      "default_price": "",
+      "bullet1": "Flexible Rubber Temples",
+      "bullet2": "Premium Anti-Fog Treatment",
+      "bullet3": "Anti-Scratch, Hard Coated Lens",
+      "bullet4": "Soft Rubber Nose Piece",
+      "bullet5": "99.9% UVA/UVB Protection",
+      "bullet6": "",
+      "bullet7": "",
+      "img_url": "https://majesticglove.github.io/Majestic/images/products/85-2107-In-Sight_1200.jpg",
+      "badge": "",
+      "sizes": [
+        {
+          "label": "Clear Anti-Fog",
+          "part": "85-2107CRA"
+        },
+        {
+          "label": "Smoke Anti-Fog",
+          "part": "85-2107SKA"
+        }
+      ]
     },
     {
       "product_title": "85-2107CLR Safety Glasses Clear",
